@@ -1,0 +1,5 @@
+streamlit>=1.38
+openai>=1.40.0
+requests>=2.31.0
+pandas>=2.2.2
+pillow>=10.3.0

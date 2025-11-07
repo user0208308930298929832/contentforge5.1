@@ -1,0 +1,16 @@
+
+<style>
+:root{--bg:#FFFFFF;--bg2:#F5F5F7;--field:#F9F9FB;--border:#E5E5E7;--text:#0F0F0F;--text-secondary:#3A3A3A;--accent:#007AFF;--shadow:0 6px 24px rgba(0,0,0,.05);--radius:14px}
+html,body,.stApp{background:var(--bg)!important;color:var(--text)!important}
+[data-testid="stSidebar"]{background:var(--bg2)!important;box-shadow:var(--shadow);color:var(--text)}
+h1,h2,h3,h4,h5,h6,p,span,label,div,small{color:var(--text)!important}
+.stCaption,.stMarkdown p{color:var(--text-secondary)!important}
+.stButton>button{background:var(--accent);color:#fff!important;border:none;border-radius:12px;padding:8px 14px;font-weight:600;box-shadow:0 3px 10px rgba(0,122,255,.15);transition:all .2s ease}
+.stButton>button:hover{background:#0066E5;transform:scale(1.02)}
+.stTextInput>div>div>input,.stSelectbox>div>div>div>div,.stNumberInput>div>div>input,.stTextArea>div>textarea{background-color:var(--field)!important;color:var(--text)!important;border:1px solid var(--border)!important;border-radius:var(--radius)!important;box-shadow:none!important}
+.stTextInput>div>div>input:focus,.stTextArea>div>textarea:focus{border-color:var(--accent)!important;outline:none!important}
+.cf-card{background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:16px 18px;box-shadow:var(--shadow);margin:10px 0}
+.cf-day{background:#fff;border:1px solid var(--border);border-radius:12px;min-height:120px;padding:10px;box-shadow:var(--shadow)}
+.cf-pill{background:#E9F2FF;color:#0A66FF;border-radius:8px;padding:6px 8px;margin:6px 0;font-size:13px;font-weight:500;display:block}
+.cf-badge{display:inline-block;background:#F0F7FF;color:#0A66FF;border-radius:999px;padding:2px 10px;font-size:12px;margin-right:6px}
+</style>
